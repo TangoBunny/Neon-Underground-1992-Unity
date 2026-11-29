@@ -1,6 +1,6 @@
 # Neon Underground 1992 for Unity
 
-The Unity 6 URP edition of Neon Underground 1992 is a standalone Windows game. The Unity project and Windows build are available together under [Releases](../../releases).
+The Unity 6 URP edition of Neon Underground 1992 is a standalone Windows game. The Unity project and Windows build are available together under [Releases](https://github.com/TangoBunny/Neon-Underground-1992-Unity/releases).
 
 ## Play on Windows
 
